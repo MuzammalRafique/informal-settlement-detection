@@ -1,53 +1,97 @@
 # Informal Settlement Classification Using Satellite Imagery
 
-**SPOK Learn Lab Project — Summer 2026 | Team project, IT:U**
+### Deep Learning | Computer Vision | ResNet-18 | PyTorch | Gradio
 
-## Overview
-This project explored whether satellite imagery and deep neural networks could support classification of aerial images of informal settlements.
+## Project Overview
 
-The team used a six-class image-classification setup: Forest, HerbaceousVegetation, Highway, Industrial, Residential, and a custom InformalSettlements class. The presentation describes a pretrained **ResNet-18** model adapted for six output classes.
+Informal settlements are often difficult to identify and analyze using traditional approaches. This project explores the use of **deep learning and satellite imagery** to classify different land-cover categories, including informal settlements.
 
-## Technical stack
-- Python, PyTorch, Torchvision
-- ResNet-18 with pretrained ImageNet weights
-- EuroSAT RGB imagery plus custom informal-settlement imagery
-- Google Colab
-- Matplotlib and scikit-learn for evaluation
-- Gradio interface 
+Developed as part of the **SPOK Learn Lab – Team 2 project**, it uses a ResNet-18 convolutional neural network (CNN) to classify satellite images into six categories. An interactive Gradio application allows users to upload images and view model predictions.
 
-## Reported results and limitations
-The team presentation reports **98.73% overall test accuracy** and precision/recall of 1.00 for the InformalSettlements class on a test support of 11 samples. It also identifies class imbalance and the limited number of informal-settlement examples as important limitations.
+## Project Objectives
+
+- Explore satellite imagery for informal settlement analysis.
+- Develop an image classification model using transfer learning.
+- Combine EuroSAT imagery with a custom informal-settlement image collection.
+- Evaluate model performance using classification metrics.
+- Build an interactive interface for image predictions.
+
+## Technology Stack
+
+| Technology   | Purpose                        |
+| ------------ | ------------------------------ |
+| Python       | Programming language           |
+| PyTorch      | Deep learning framework        |
+| ResNet-18    | Image classification model     |
+| EuroSAT      | Satellite image dataset        |
+| Google Colab | Model development and training |
+| Gradio       | Interactive web application    |
+| Matplotlib   | Evaluation visualizations      |
+
+## Classification Categories
+
+The model supports six classes:
+
+1. Forest
+2. HerbaceousVegetation
+3. Highway
+4. Industrial
+5. InformalSettlements
+6. Residential
+
+## Project Workflow
+
+**Define → Ideate → Research → Data Collection → Preprocessing → Model Training → Evaluation → Gradio Application**
+
+1. **Define:** Identify the problem, objectives, and project scope.
+2. **Ideate:** Explore possible approaches and select a deep learning solution.
+3. **Research:** Review satellite imagery datasets, related research, and ResNet-18.
+4. **Data Collection:** Use selected EuroSAT categories and a separate informal-settlement image collection.
+5. **Preprocessing:** Prepare and organize images for model training.
+6. **Model Training:** Adapt a ResNet-18 model for six-class image classification.
+7. **Evaluation:** Assess performance using accuracy, precision, recall, F1-score, and a confusion matrix.
+8. **Application:** Develop a Gradio interface for interactive image classification.
+
+## Model Results
+
+\<details> \<summary>\<strong>Reported model performance\</strong>\</summary>
+
+The project presentation reports:
+
+- **Overall test accuracy: 98.73%**
+- InformalSettlements precision: 1.00
+- InformalSettlements recall: 1.00
+- InformalSettlements test support: 11 samples
+
+**Important:** The informal-settlement test sample count is limited, and the dataset has class imbalance. These results should therefore be interpreted cautiously. Further testing with a larger and more diverse dataset is needed to assess generalization.
 
 
-## My contributions
-My contributions covered a combination of dataset preparation and preprocessing, model training/evaluation activities, working with metrics and visualizations, contributing to the Gradio interface, and research/documentation/presentation. This was collaborative team work; distinguish individual contributions from shared team outputs.
+## Gradio Web Application
 
-## Structure
-```text
-├── README.md
-├── requirements.txt
-├── .gitignore
-├── src/
-│   └── original_colab_training_script.py
-├── app/
-├── data/
-├── results/
-├── notebooks/
-├── images/application_screenshots/
-└── docs/
-    ├── PROJECT_OVERVIEW.md
-    └── SPOK_Team_2_Project_Presentation.pptx
-```
+The project includes an interactive application where users can:
 
-## Getting started
-The supplied script was written for Google Colab and expects dataset archives in the Colab/Google Drive environment. It is preserved as supplied, not yet converted into a portable local training package.
+- Upload a satellite image.
+- Receive a predicted land-cover category.
+- View confidence scores for all six classes.
 
-1. Obtain EuroSAT from its official source and review its usage terms.
-2. Add only custom imagery that the team is authorized to redistribute.
-3. Review and adapt paths in `src/original_colab_training_script.py`.
-4. Confirm the final training configuration and evaluation split.
-5. Add the final Gradio source to `app/`, then document and test its launch instructions.
+The application uses the trained ResNet-18 checkpoint for inference.
 
+## Limitations and Future Improvements
 
-## Acknowledgements
-A collaborative SPOK Learn Lab Team 2 project. Retain appropriate team, supervisor, and institutional acknowledgements when publishing approved materials.
+- Expand the informal-settlement image collection.
+- Address class imbalance.
+- Test the model on independent geographic regions.
+- Improve model robustness and generalization.
+- Extend evaluation using larger and more diverse datasets.
+
+## Team Project
+
+**Project:** SPOK Learn Lab – Team 2
+**Focus:** Deep Learning for Informal Settlement Classification
+**Approach:** Satellite Image Classification using ResNet-18
+
+This project demonstrates an end-to-end workflow combining research, dataset preparation, deep learning, model evaluation, and an interactive application.
+
+---
+
+*Developed for academic and research purposes.*
