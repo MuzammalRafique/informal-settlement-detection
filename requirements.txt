@@ -1,0 +1,8 @@
+torch
+torchvision
+matplotlib
+scikit-learn
+seaborn
+numpy
+Pillow
+# Add the Gradio version used by the team after checking the app source.
