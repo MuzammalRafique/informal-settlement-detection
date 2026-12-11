@@ -19,5 +19,3 @@ Can satellite imagery and deep neural networks support classification of aerial 
 
 ## Evaluation and limitations
 The presentation reports 98.73% test accuracy and identifies class imbalance / limited informal-settlement samples as a major limitation. It recommends collecting more samples, data augmentation, and class weighting.
-
-The uploaded script specifies 5 epochs, while the presentation describes 30 epochs. Confirm the exact final experiment before claiming reproducibility.
